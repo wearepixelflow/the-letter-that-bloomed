@@ -6,7 +6,7 @@
 
 An interactive love story in a single HTML file: a letter made of characters burns into embers, beats as a heart and blooms into a velvet rose.
 
-[![Live demo](https://img.shields.io/badge/▶_Live_demo-ff2d6f?style=for-the-badge)](https://wearepixelflow.github.io/the-letter-that-bloomed/)
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-ff2d6f?style=for-the-badge)](https://www.instagram.com/p/Dhkp8tuuyQt/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
